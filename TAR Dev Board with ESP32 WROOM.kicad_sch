@@ -5232,6 +5232,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDPWR"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:PWR_FLAG"
 			(power global)
 			(pin_numbers
@@ -13120,7 +13307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29cdf233-b82c-4568-9987-e71a1b70ed66")
-		(property "Reference" "C12"
+		(property "Reference" "Cin1"
 			(at 138.43 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13184,7 +13371,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C12")
+					(reference "Cin1")
 					(unit 1)
 				)
 			)
@@ -13987,7 +14174,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c1afe9c-fa50-447b-87df-d50e1a6ec628")
-		(property "Reference" "R20"
+		(property "Reference" "Rfbb1"
 			(at 236.22 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14051,7 +14238,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "R20")
+					(reference "Rfbb1")
 					(unit 1)
 				)
 			)
@@ -15073,7 +15260,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63a5fbdb-02aa-4498-9d10-4d3f3475719c")
-		(property "Reference" "R12"
+		(property "Reference" "Rreset1"
 			(at 166.37 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15135,7 +15322,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "R12")
+					(reference "Rreset1")
 					(unit 1)
 				)
 			)
@@ -16637,7 +16824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d4f28a7-0e20-408e-b240-058c72cc58af")
-		(property "Reference" "C11"
+		(property "Reference" "Cinx2"
 			(at 125.73 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16701,7 +16888,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C11")
+					(reference "Cinx2")
 					(unit 1)
 				)
 			)
@@ -16892,7 +17079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "831278a3-cdb8-44f2-b6ae-29ebf993cb25")
-		(property "Reference" "C7"
+		(property "Reference" "Cin2"
 			(at 114.3 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16956,7 +17143,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C7")
+					(reference "Cin2")
 					(unit 1)
 				)
 			)
@@ -18028,7 +18215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99012188-e119-4223-8922-6c4c15d41eec")
-		(property "Reference" "R21"
+		(property "Reference" "Rfbt1"
 			(at 236.22 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18092,7 +18279,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "R21")
+					(reference "Rfbt1")
 					(unit 1)
 				)
 			)
@@ -18459,6 +18646,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 378.46 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d15d4c7-1816-47f7-9bfa-914ab05c1cec")
+		(property "Reference" "#FLG02"
+			(at 378.46 219.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 378.46 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 378.46 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 378.46 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd79bf83-95ad-43dc-854c-2ef765b8b2ab")
+		)
+		(instances
+			(project "TAR Dev Board with ESP32 WROOM"
+				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
 		(at 402.59 254 0)
 		(unit 1)
@@ -18724,7 +18989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac132d46-a1f9-412b-9aad-430e6ddca57e")
-		(property "Reference" "C18"
+		(property "Reference" "Cbias1"
 			(at 148.59 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18788,7 +19053,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C18")
+					(reference "Cbias1")
 					(unit 1)
 				)
 			)
@@ -18888,7 +19153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4f8d0de-1eb6-4054-82fb-2fee54085b7f")
-		(property "Reference" "C19"
+		(property "Reference" "Cout1"
 			(at 262.89 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18952,7 +19217,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C19")
+					(reference "Cout1")
 					(unit 1)
 				)
 			)
@@ -19862,7 +20127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6dbb2eb-ae59-4d85-8450-a5db489b7f7f")
-		(property "Reference" "C17"
+		(property "Reference" "Cvcc1"
 			(at 135.89 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19926,7 +20191,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C17")
+					(reference "Cvcc1")
 					(unit 1)
 				)
 			)
@@ -20797,6 +21062,84 @@
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 219.71 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2f2e16d-a4ec-4bb6-8d4e-c5c41b96b3aa")
+		(property "Reference" "#PWR07"
+			(at 219.71 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 219.583 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 219.71 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69a09969-fc4a-4ed2-a17d-8db3650bde3f")
+		)
+		(instances
+			(project "TAR Dev Board with ESP32 WROOM"
+				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -22459,7 +22802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6ad7fac-e54a-467a-bc69-2e8570ae76a3")
-		(property "Reference" "C16"
+		(property "Reference" "Cinx1"
 			(at 151.13 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22523,7 +22866,7 @@
 		(instances
 			(project "TAR Dev Board with ESP32 WROOM"
 				(path "/9d132d81-dfed-4af5-bfef-84012fe773da"
-					(reference "C16")
+					(reference "Cinx1")
 					(unit 1)
 				)
 			)
